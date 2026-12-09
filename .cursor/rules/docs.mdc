@@ -1,0 +1,19 @@
+---
+description: Keep docs sparse; where decisions go
+alwaysApply: true
+---
+
+# Documentation hygiene
+
+Add a `docs/*.md` only for a decision record, an ops contract or a runbook the code cannot own. Default: do not add a new doc. Ship status goes in Issues and PRs, not `docs/`.
+
+## Decisions
+
+- **Made decision** (it changes how the work behaves or is run): edit the doc it changes in place, then add one dated line to `docs/DECISIONS.md` saying what changed and where. Delete a line a later decision supersedes; git keeps the history.
+- **Open decision** (not made yet): a row in `docs/open-decisions.md`, created if missing. When it resolves, record it as above and delete the row.
+- **Task** that carries out a decision: an Issue, not a doc.
+- **Option or research**: in the relevant doc's section, not in the decisions files.
+
+## Never commit
+
+Credentials, tokens, client personal data, contract amounts, or milestone status diaries.
