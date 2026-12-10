@@ -92,6 +92,7 @@ jobs:
           server-dir: ${{ steps.secrets.outputs.en }}
           dangerous-clean-slate: false
           exclude: |
+            .htaccess
             **/.git*
             **/.git*/**
             **/README.md
